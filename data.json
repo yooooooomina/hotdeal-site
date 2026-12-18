@@ -8,7 +8,7 @@
     "discountRate": "",
     "imageUrl": "https://img1c.coupangcdn.com/image/retail/images/45775547563672-e9b83757-fd28-4a5d-92de-7ce0af9bf330.jpg",
     "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9371774&itemId=22420087522&vendorItemId=88377301407&traceid=V0-143-90293e766f4ba76f&pt=0&slot=1",
-    "createdAt": "2026-12-18T15:03:01.767400+09:00"
+    "createdAt": "2026-12-18T22:31:14.776534+09:00"
   },
   {
     "id": "coupang_9391860017",
@@ -17,9 +17,9 @@
     "price": "16,260원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://static.coupangcdn.com/image/retail/images/679853967015513-452dcf75-38f5-4485-865b-f658447bcb86.jpg",
+    "imageUrl": "https://image5.coupangcdn.com/image/retail/images/679853967015513-452dcf75-38f5-4485-865b-f658447bcb86.jpg",
     "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9391860017&itemId=24339427562&vendorItemId=88377301288&traceid=V0-143-cdae41a591c40b3c&pt=0&slot=2",
-    "createdAt": "2026-12-18T15:03:01.767419+09:00"
+    "createdAt": "2026-12-18T22:31:14.776553+09:00"
   },
   {
     "id": "coupang_8157286425",
@@ -28,9 +28,9 @@
     "price": "21,900원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://image8.coupangcdn.com/image/retail/images/36145048252261-5d1ae7f2-d59b-4194-baef-461793e3195b.jpg",
+    "imageUrl": "https://img2c.coupangcdn.com/image/retail/images/36145048252261-5d1ae7f2-d59b-4194-baef-461793e3195b.jpg",
     "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=8157286425&itemId=20072566228&vendorItemId=3000415078&traceid=V0-143-41c0e706ad6363ca&pt=0&slot=3",
-    "createdAt": "2026-12-18T15:03:01.767427+09:00"
+    "createdAt": "2026-12-18T22:31:14.776557+09:00"
   },
   {
     "id": "coupang_8245824385",
@@ -39,152 +39,9 @@
     "price": "23,420원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://image10.coupangcdn.com/image/retail/images/612679576866745-4943478e-3529-417a-9e9e-1f447e90c1d1.jpg",
+    "imageUrl": "https://img1a.coupangcdn.com/image/retail/images/612679576866745-4943478e-3529-417a-9e9e-1f447e90c1d1.jpg",
     "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=8245824385&itemId=27239055720&vendorItemId=94034890092&traceid=V0-143-00e11449d3264cef&pt=0&slot=4",
-    "createdAt": "2026-12-18T15:03:01.767432+09:00"
-  },
-  {
-    "id": "coupang_10000011592868",
-    "source": "coupang",
-    "title": "★종일 종합이용권 1인",
-    "price": "67,000원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image4.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/18c39e32-850b-4247-a36f-77fa49be320b.jpg",
-    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011592868&vendorItemId=70000323225082&itemId=20002267806313&traceid=V0-143-558ce205684d5588&pt=0&slot=5",
-    "createdAt": "2026-12-18T15:03:01.767436+09:00"
-  },
-  {
-    "id": "coupang_10000011381151",
-    "source": "coupang",
-    "title": "★선착순 골박★ 실버시즌 주간권 대인 (NB390295)",
-    "price": "62,000원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image13.coupangcdn.com/image/travel_reactor/travelSeller/common/A01316233/68417628-996f-4a69-8639-4c7c64caafda.jpg",
-    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011381151&vendorItemId=70000323230919&itemId=20002267812950&traceid=V0-143-3544444dfa6d3390&pt=0&slot=6",
-    "createdAt": "2026-12-18T15:03:01.767441+09:00"
-  },
-  {
-    "id": "coupang_7992079901",
-    "source": "coupang",
-    "title": "데니그리스 유기농 사과 식초",
-    "price": "8,060원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image6.coupangcdn.com/image/retail/images/45561989066597-47a4d20d-4337-4e2d-a3cb-e6dcd1e12206.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=7992079901&itemId=11652049882&vendorItemId=78926482958&traceid=V0-143-7d417438a3743381&pt=0&slot=7",
-    "createdAt": "2026-12-18T15:03:01.767445+09:00"
-  },
-  {
-    "id": "coupang_10000011591490",
-    "source": "coupang",
-    "title": "★★특가★ 롯데월드 아쿠아리움 1인권",
-    "price": "37,000원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://img4a.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/de6934f5-d2e8-49ca-bd15-3a2cea400d9d.jpg",
-    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011591490&vendorItemId=70000323080510&itemId=20002267654582&traceid=V0-143-339d136cd7ec092e&pt=0&slot=8",
-    "createdAt": "2026-12-18T15:03:01.767449+09:00"
-  },
-  {
-    "id": "coupang_10000011590521",
-    "source": "coupang",
-    "title": "★골드박스★ 50% 아기상어 비밀 초대장",
-    "price": "23,000원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image6.coupangcdn.com/image/travel_reactor/travelSeller/common/A00831726/56bb67f1-180b-44e7-b29d-03aaf41c819c.jpg",
-    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011590521&vendorItemId=70000323085534&itemId=20002267659705&traceid=V0-143-388009a73fa7fb88&pt=0&slot=9",
-    "createdAt": "2026-12-18T15:03:01.767453+09:00"
-  },
-  {
-    "id": "coupang_10000011592870",
-    "source": "coupang",
-    "title": "★로우3시즌 1인 종일권",
-    "price": "46,000원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://img2c.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/f7d2aa09-a642-4159-ba0c-ac788c458127.jpg",
-    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011592870&vendorItemId=70000323226785&itemId=20002267808026&traceid=V0-143-e9995a62c46258d8&pt=0&slot=10",
-    "createdAt": "2026-12-18T15:03:01.767457+09:00"
-  },
-  {
-    "id": "coupang_10000011488443",
-    "source": "coupang",
-    "title": "[골드박스]3시간_어른(~1/31)",
-    "price": "15,000원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image11.coupangcdn.com/image/travel_reactor/travelSeller/common/A00428744/27473fc5-ec65-4472-a51e-cf2953d59ae4.jpg",
-    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011488443&vendorItemId=70000323113062&itemId=20002267688962&traceid=V0-143-6fd2ea4ebe1e86e9&pt=0&slot=11",
-    "createdAt": "2026-12-18T15:03:01.767460+09:00"
-  },
-  {
-    "id": "coupang_201860684",
-    "source": "coupang",
-    "title": "탐사 고양이 두부모래 7 L(2.8 kg)",
-    "price": "25,990원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://img3a.coupangcdn.com/image/retail/images/886894950603001-a70e437a-1411-4f00-b7a3-71c533d4bed5.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=201860684&itemId=589440615&vendorItemId=4543610276&traceid=V0-143-7f90cf56704bf3a8&pt=0&slot=12",
-    "createdAt": "2026-12-18T15:03:01.767465+09:00"
-  },
-  {
-    "id": "coupang_5237524521",
-    "source": "coupang",
-    "title": "휘슬러 에센 레드 실리콘 볶음스푼",
-    "price": "19,900원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image11.coupangcdn.com/image/vendor_inventory/c2d6/1d8d76d8272a5f23d8df0d30126f41b4ecb0cb696e1e812e29d0fddf4276.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=5237524521&itemId=7390770068&vendorItemId=5253298249&traceid=V0-143-87daa5ad9256788b&pt=0&slot=13",
-    "createdAt": "2026-12-18T15:03:01.767469+09:00"
-  },
-  {
-    "id": "coupang_9196345662",
-    "source": "coupang",
-    "title": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
-    "price": "35,100원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://img4a.coupangcdn.com/image/retail/images/2025/11/19/14/1/007b0c0a-6def-4797-8980-17d57e762425.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9196345662&itemId=27146244203&vendorItemId=94114100290&traceid=V0-143-ba096fdda1826649&pt=0&slot=14",
-    "createdAt": "2026-12-18T15:03:01.767473+09:00"
-  },
-  {
-    "id": "coupang_8997954886",
-    "source": "coupang",
-    "title": "연세두유 무가당 국산약콩 99%",
-    "price": "14,650원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image10.coupangcdn.com/image/retail/images/2025/07/03/11/3/52b52aa1-a792-4f5a-aa44-7a55beea00eb.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=8997954886&itemId=25946550087&vendorItemId=92929699842&traceid=V0-143-a7dbf10533de053a&pt=0&slot=15",
-    "createdAt": "2026-12-18T15:03:01.767477+09:00"
-  },
-  {
-    "id": "coupang_9455071707",
-    "source": "coupang",
-    "title": "대야농협 2026년산 햅쌀 큰들의꿈 신동진 완전미",
-    "price": "32,980원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image10.coupangcdn.com/image/retail/images/3651805086926-9123013a-d15d-40cc-b6dd-1ec6d2e11a1f.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9455071707&itemId=28131223272&vendorItemId=95086842151&traceid=V0-143-5d52fdb333b125b6&pt=0&slot=16",
-    "createdAt": "2026-12-18T15:03:01.767483+09:00"
-  },
-  {
-    "id": "coupang_9544700772",
-    "source": "coupang",
-    "title": "키루에 행거 이동식행거 스탠드 옷걸이행거 이동식 튼튼한행거 스탠드행거 철제 다용도",
-    "price": "23,600원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image6.coupangcdn.com/image/vendor_inventory/27b8/de64cbd90ae1969afd555ad4de697a21a604e4135c13c4b7549f8e7f9c5c.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9544700772&itemId=28474327292&vendorItemId=96274810115&traceid=V0-143-74b5b04faa8d478d&pt=0&slot=17",
-    "createdAt": "2026-12-18T15:03:01.767489+09:00"
+    "createdAt": "2026-12-18T22:31:14.776559+09:00"
   },
   {
     "id": "coupang_9235174023",
@@ -193,64 +50,42 @@
     "price": "19,920원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://img2c.coupangcdn.com/image/retail/images/213802933679323-888bffef-58ca-4f23-a151-ad3160c9d456.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9235174023&itemId=26803409478&vendorItemId=93773827051&traceid=V0-143-253d16c279907f21&pt=0&slot=18",
-    "createdAt": "2026-12-18T15:03:01.767496+09:00"
+    "imageUrl": "https://img2a.coupangcdn.com/image/retail/images/213802933679323-888bffef-58ca-4f23-a151-ad3160c9d456.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9235174023&itemId=26803409478&vendorItemId=93773827051&traceid=V0-143-253d16c279907f21&pt=0&slot=5",
+    "createdAt": "2026-12-18T22:31:14.776562+09:00"
   },
   {
-    "id": "coupang_7196702728",
+    "id": "coupang_9196345662",
     "source": "coupang",
-    "title": "펑크린 울트라겔 배수관 세정제",
-    "price": "10,110원",
+    "title": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
+    "price": "35,100원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://img4a.coupangcdn.com/image/retail/images/122634733607541-732370a5-28e7-44e3-83cb-2be45947d12c.png",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=7196702728&itemId=18202284707&vendorItemId=88825982856&traceid=V0-143-ff5e96dc0f792c04&pt=0&slot=19",
-    "createdAt": "2026-12-18T15:03:01.767500+09:00"
+    "imageUrl": "https://image11.coupangcdn.com/image/retail/images/2025/11/19/14/9/c028e546-ffca-4b0c-b383-d55625fae328.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9196345662&itemId=27146244205&vendorItemId=94114100291&traceid=V0-143-ba096fdda1826649&pt=0&slot=6",
+    "createdAt": "2026-12-18T22:31:14.776564+09:00"
   },
   {
-    "id": "coupang_6081904719",
+    "id": "coupang_8997954886",
     "source": "coupang",
-    "title": "숙면예감 대형 메밀 사각배개",
-    "price": "18,300원",
+    "title": "연세두유 무가당 국산약콩 99%",
+    "price": "14,650원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://static.coupangcdn.com/image/retail/images/1823393562228244-ffc7a1bc-7820-4730-9a75-7405ca016c19.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=6081904719&itemId=10924045038&vendorItemId=85191543918&traceid=V0-143-562bec5899d5aa10&pt=0&slot=20",
-    "createdAt": "2026-12-18T15:03:01.767504+09:00"
+    "imageUrl": "https://image3.coupangcdn.com/image/retail/images/2025/07/03/11/3/52b52aa1-a792-4f5a-aa44-7a55beea00eb.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=8997954886&itemId=25946550087&vendorItemId=92929699842&traceid=V0-143-a7dbf10533de053a&pt=0&slot=7",
+    "createdAt": "2026-12-18T22:31:14.776567+09:00"
   },
   {
-    "id": "coupang_10000011592869",
+    "id": "coupang_9544700772",
     "source": "coupang",
-    "title": "★종일 종합이용권 1인",
-    "price": "49,000원",
+    "title": "키루에 행거 이동식행거 스탠드 옷걸이행거 이동식 튼튼한행거 스탠드행거 철제 다용도",
+    "price": "23,600원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://img1a.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/86717218-ea36-47fe-b499-8ea20c8258ce.jpg",
-    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011592869&vendorItemId=70000323225143&itemId=20002267807954&traceid=V0-143-65fc73794d24dece&pt=0&slot=21",
-    "createdAt": "2026-12-18T15:03:01.767508+09:00"
-  },
-  {
-    "id": "coupang_5455506230",
-    "source": "coupang",
-    "title": "블루밍 안심세척 방수비데",
-    "price": "169,000원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://img5a.coupangcdn.com/image/retail/images/96222074080990-8ccbcedf-4356-41c3-8a47-4f08a335c5ce.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=5455506230&itemId=8337256071&vendorItemId=75625078264&traceid=V0-143-fdb6297dd06742bc&pt=0&slot=22",
-    "createdAt": "2026-12-18T15:03:01.767512+09:00"
-  },
-  {
-    "id": "coupang_6701873925",
-    "source": "coupang",
-    "title": "[로켓프레시] 엠보그 버거용 슬라이스 치즈",
-    "price": "10,480원",
-    "originalPrice": "",
-    "discountRate": "",
-    "imageUrl": "https://image5.coupangcdn.com/image/retail/images/711652723374821-5e9845e1-a80f-4645-acaa-0b846be82c6a.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=6701873925&itemId=24534325876&vendorItemId=91546918803&traceid=V0-143-63cb3fe2d521f5bf&pt=0&slot=23",
-    "createdAt": "2026-12-18T15:03:01.767516+09:00"
+    "imageUrl": "https://img1a.coupangcdn.com/image/vendor_inventory/1d8d/702fce83985faf7b55ee4a22f722b96e3d2b777214424425f53f7ed3315a.png",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9544700772&itemId=28474327263&vendorItemId=96274810113&traceid=V0-143-74b5b04faa8d478d&pt=0&slot=8",
+    "createdAt": "2026-12-18T22:31:14.776569+09:00"
   },
   {
     "id": "coupang_6305640412",
@@ -259,8 +94,195 @@
     "price": "21,600원",
     "originalPrice": "",
     "discountRate": "",
-    "imageUrl": "https://image12.coupangcdn.com/image/retail/images/593606494024484-7bfa6933-5518-46af-8c5e-248fcc3d8f6e.jpg",
-    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=6305640412&itemId=13061329763&vendorItemId=80323933655&traceid=V0-143-526f406a0983caae&pt=0&slot=24",
-    "createdAt": "2026-12-18T15:03:01.767520+09:00"
+    "imageUrl": "https://image10.coupangcdn.com/image/retail/images/593606494024484-7bfa6933-5518-46af-8c5e-248fcc3d8f6e.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=6305640412&itemId=13061329763&vendorItemId=80323933655&traceid=V0-143-526f406a0983caae&pt=0&slot=9",
+    "createdAt": "2026-12-18T22:31:14.776572+09:00"
+  },
+  {
+    "id": "coupang_7196702728",
+    "source": "coupang",
+    "title": "펑크린 울트라겔 배수관 세정제",
+    "price": "10,110원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image7.coupangcdn.com/image/retail/images/122634733607541-732370a5-28e7-44e3-83cb-2be45947d12c.png",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=7196702728&itemId=18202284707&vendorItemId=88825982856&traceid=V0-143-ff5e96dc0f792c04&pt=0&slot=10",
+    "createdAt": "2026-12-18T22:31:14.776574+09:00"
+  },
+  {
+    "id": "coupang_5237524521",
+    "source": "coupang",
+    "title": "휘슬러 에센 레드 실리콘 볶음스푼",
+    "price": "19,900원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://img3a.coupangcdn.com/image/vendor_inventory/c2d6/1d8d76d8272a5f23d8df0d30126f41b4ecb0cb696e1e812e29d0fddf4276.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=5237524521&itemId=7390770068&vendorItemId=5253298249&traceid=V0-143-87daa5ad9256788b&pt=0&slot=11",
+    "createdAt": "2026-12-18T22:31:14.776576+09:00"
+  },
+  {
+    "id": "coupang_5455506230",
+    "source": "coupang",
+    "title": "블루밍 안심세척 방수비데",
+    "price": "189,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image4.coupangcdn.com/image/retail/images/96388806748302-aabb1ac3-2265-4e71-b233-e7be24c634b5.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=5455506230&itemId=19248115350&vendorItemId=86363935612&traceid=V0-143-fdb6297dd06742bc&pt=0&slot=12",
+    "createdAt": "2026-12-18T22:31:14.776579+09:00"
+  },
+  {
+    "id": "coupang_10000011592868",
+    "source": "coupang",
+    "title": "★종일 종합이용권 1인",
+    "price": "67,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://img4c.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/18c39e32-850b-4247-a36f-77fa49be320b.jpg",
+    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011592868&vendorItemId=70000323225082&itemId=20002267806313&traceid=V0-143-558ce205684d5588&pt=0&slot=13",
+    "createdAt": "2026-12-18T22:31:14.776581+09:00"
+  },
+  {
+    "id": "coupang_10000011381151",
+    "source": "coupang",
+    "title": "★선착순 골박★ 실버시즌 주간권 대인 (NB390295)",
+    "price": "62,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image7.coupangcdn.com/image/travel_reactor/travelSeller/common/A01316233/68417628-996f-4a69-8639-4c7c64caafda.jpg",
+    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011381151&vendorItemId=70000323230919&itemId=20002267812950&traceid=V0-143-3544444dfa6d3390&pt=0&slot=14",
+    "createdAt": "2026-12-18T22:31:14.776585+09:00"
+  },
+  {
+    "id": "coupang_6081904719",
+    "source": "coupang",
+    "title": "숙면예감 대형 메밀 사각배개",
+    "price": "18,300원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image12.coupangcdn.com/image/retail/images/84955214957866-0b69403d-6601-4958-a34c-ff2958036c6a.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=6081904719&itemId=5946587081&vendorItemId=85191545170&traceid=V0-143-562bec5899d5aa10&pt=0&slot=15",
+    "createdAt": "2026-12-18T22:31:14.776588+09:00"
+  },
+  {
+    "id": "coupang_10000011591490",
+    "source": "coupang",
+    "title": "★★특가★ 롯데월드 아쿠아리움 1인권",
+    "price": "37,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://img1c.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/de6934f5-d2e8-49ca-bd15-3a2cea400d9d.jpg",
+    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011591490&vendorItemId=70000323080510&itemId=20002267654582&traceid=V0-143-339d136cd7ec092e&pt=0&slot=16",
+    "createdAt": "2026-12-18T22:31:14.776592+09:00"
+  },
+  {
+    "id": "coupang_7621724421",
+    "source": "coupang",
+    "title": "캐리어 클라윈드 슬림형 냉장고 155L 방문설치",
+    "price": "239,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image2.coupangcdn.com/image/retail/images/25771892747258-beeba2b2-81aa-4cbf-85a3-21e85378db8b.png",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=7621724421&itemId=20208758365&vendorItemId=87298914562&traceid=V0-143-f014696650f87082&pt=0&slot=17",
+    "createdAt": "2026-12-18T22:31:14.776594+09:00"
+  },
+  {
+    "id": "coupang_10000011590521",
+    "source": "coupang",
+    "title": "★골드박스★ 50% 아기상어 비밀 초대장",
+    "price": "23,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://img2a.coupangcdn.com/image/travel_reactor/travelSeller/common/A00831726/56bb67f1-180b-44e7-b29d-03aaf41c819c.jpg",
+    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011590521&vendorItemId=70000323085534&itemId=20002267659705&traceid=V0-143-388009a73fa7fb88&pt=0&slot=18",
+    "createdAt": "2026-12-18T22:31:14.776597+09:00"
+  },
+  {
+    "id": "coupang_10000011591001",
+    "source": "coupang",
+    "title": "(골드박스)1인 입장권 1인권",
+    "price": "32,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://img4a.coupangcdn.com/image/travel_reactor/travelSeller/common/A00668506/75cf6f82-5b3b-41b4-b9ec-322df82711d6.jpg",
+    "link": "https://link.coupang.com/re/AFFTDP?lptag=AF2056156&pageKey=10000011591001&vendorItemId=70000323040821&itemId=20002267612174&traceid=V0-143-0dd78d5de246fe00&pt=0&slot=19",
+    "createdAt": "2026-12-18T22:31:14.776601+09:00"
+  },
+  {
+    "id": "coupang_1085232082",
+    "source": "coupang",
+    "title": "브리츠 휴대용 FM AM 아날로그 라디오",
+    "price": "39,800원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image2.coupangcdn.com/image/vendor_inventory/fd48/82d375ac3ca27e648ccdf6b6f5eb4ab65be777a3dc7a2db0a70a49af5dcc.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=1085232082&itemId=2039198739&vendorItemId=70038599357&traceid=V0-143-f65eafd71ba22a65&pt=0&slot=20",
+    "createdAt": "2026-12-18T22:31:14.776604+09:00"
+  },
+  {
+    "id": "coupang_9055193080",
+    "source": "coupang",
+    "title": "베베숲 오리지널 유아물티슈 캡형",
+    "price": "12,900원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image15.coupangcdn.com/image/retail/images/113172057300973-a7a9019b-71b0-45e6-ab9b-96e592e5d79a.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9055193080&itemId=26580135849&vendorItemId=90409777279&traceid=V0-143-21367edf7e884a08&pt=0&slot=21",
+    "createdAt": "2026-12-18T22:31:14.776606+09:00"
+  },
+  {
+    "id": "coupang_6701873925",
+    "source": "coupang",
+    "title": "[로켓프레시] 엠보그 버거용 슬라이스 치즈",
+    "price": "10,480원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image11.coupangcdn.com/image/retail/images/711652723374821-5e9845e1-a80f-4645-acaa-0b846be82c6a.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=6701873925&itemId=24534325876&vendorItemId=91546918803&traceid=V0-143-63cb3fe2d521f5bf&pt=0&slot=22",
+    "createdAt": "2026-12-18T22:31:14.776610+09:00"
+  },
+  {
+    "id": "coupang_7099330219",
+    "source": "coupang",
+    "title": "번개표 절전형 뉴 개별스위치 멀티탭 3구 WI-MC31633",
+    "price": "12,900원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image3.coupangcdn.com/image/vendor_inventory/7401/c31097d2baabf50d60324c15fe2665c508a9f93e41d56970e50329e7ce14.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=7099330219&itemId=17716640399&vendorItemId=84881487124&traceid=V0-143-19f425732808f0a4&pt=0&slot=23",
+    "createdAt": "2026-12-18T22:31:14.776612+09:00"
+  },
+  {
+    "id": "coupang_9182556747",
+    "source": "coupang",
+    "title": "립아이스 멘소래담 틴티드 컬러 립밤",
+    "price": "6,600원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image1.coupangcdn.com/image/retail/images/137601115087837-12172e8b-5ea1-4d42-8202-1303d6f08a74.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=9182556747&itemId=3008658437&vendorItemId=70996869072&traceid=V0-143-f2e5843b113edb0c&pt=0&slot=24",
+    "createdAt": "2026-12-18T22:31:14.776615+09:00"
+  },
+  {
+    "id": "coupang_5510956098",
+    "source": "coupang",
+    "title": "곰곰 묵은지",
+    "price": "7,590원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image1.coupangcdn.com/image/retail/images/1849044547524319-d9042119-df4d-43e0-aecf-b9977e9fd77d.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=5510956098&itemId=8590057154&vendorItemId=75877321996&traceid=V0-143-102a64fef3393481&pt=0&slot=25",
+    "createdAt": "2026-12-18T22:31:14.776617+09:00"
+  },
+  {
+    "id": "coupang_6468225331",
+    "source": "coupang",
+    "title": "더국민 돌자반 볶음",
+    "price": "10,000원",
+    "originalPrice": "",
+    "discountRate": "",
+    "imageUrl": "https://image2.coupangcdn.com/image/rs_quotation_api/gr8fmgqu/657009b0ceca4a02aba292d23f05a944.jpg",
+    "link": "https://link.coupang.com/re/AFFSDP?lptag=AF2056156&pageKey=6468225331&itemId=25880373897&vendorItemId=92866402262&traceid=V0-143-1cde97b1b0ce2f6d&pt=0&slot=26",
+    "createdAt": "2026-12-18T22:31:14.776620+09:00"
   }
 ]
